@@ -2,7 +2,7 @@
 
 The project offers a set of functionalities:
 * **Create a short URL**. See in `core` the use case `CreateShortUrlUseCase` and in `delivery` the REST
-  controller `UrlShortenerController`.
+  controller `UrlShortenerController`. Also inside the case `CreateShortUrlUseCase` is checked the  reachability and security(Google Safe Browsing) of the link. 
 
 * **Redirect to a URL**. See in `core` the use case `RedirectUseCase` and in `delivery` the REST
   controller `UrlShortenerController`.
